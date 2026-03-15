@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+_research_cache/
+bp_config.json
+*.output
+.claude/
